@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1 id="title">Heading</h1>
+  <p class="desc">Paragraph 1</p>
+  <p class="desc">Paragraph 2</p>
+
+  <script>
+    // Select by ID
+    const title = document.getElementById("title");
+    title.style.color = "red";
+
+    // Select first element by class selector
+    const firstDesc = document.querySelector(".desc");
+    firstDesc.style.fontWeight = "bold";
+
+    // Select all elements matching a tag/class selector
+    const allDesc = document.querySelectorAll(".desc");
+    console.log("Total paragraphs:", allDesc.length);
+  </script>
+</body>
+</html>
