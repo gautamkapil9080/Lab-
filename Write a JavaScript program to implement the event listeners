@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <p id="box">Hover or double-click on this text.</p>
+
+  <script>
+    const box = document.getElementById("box");
+
+    // Mouseover event listener
+    box.addEventListener("mouseover", () => {
+      box.style.color = "blue";
+    });
+
+    // Mouseout event listener
+    box.addEventListener("mouseout", () => {
+      box.style.color = "black";
+    });
+  </script>
+</body>
+</html>
