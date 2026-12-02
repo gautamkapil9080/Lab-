@@ -1,0 +1,21 @@
+e. Write a JavaScript program to With three types of functions
+
+// i. Function declaration
+function greetDeclaration(name) {
+  return "Hello, " + name + " (from Function Declaration)";
+}
+
+// ii. Function definition (expression)
+const greetDefinition = function (name) {
+  return "Hello, " + name + " (from Function Definition/Expression)";
+};
+
+// iii. Arrow function
+const greetArrow = (name) => {
+  return "Hello, " + name + " (from Arrow Function)";
+};
+
+console.log(greetDeclaration("Kapil"));
+console.log(greetDefinition("Kapil"));
+console.log(greetArrow("Kapil"));
+
