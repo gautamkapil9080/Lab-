@@ -1,0 +1,24 @@
+import React, { useState } from "react";
+
+function WelcomeMessage() {
+  return <h2>Welcome, User!</h2>;
+}
+
+function GuestMessage() {
+  return <h2>Please Sign In</h2>;
+}
+
+function ConditionalRender() {
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+
+  return (
+    <div>
+      {isLoggedIn ? <WelcomeMessage /> : <GuestMessage />}
+      <button onClick={() => setIsLoggedIn(!isLoggedIn)}>
+        Toggle Login
+      </button>
+    </div>
+  );
+}
+
+export default ConditionalRender;
