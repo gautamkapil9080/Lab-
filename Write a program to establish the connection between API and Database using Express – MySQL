@@ -1,0 +1,38 @@
+const express = require("express");
+const mysql = require("mysql2");
+
+const app = express();
+app.use(express.json());
+
+// 1. Configure the MySQL database connection
+const db = mysql.createConnection({
+  host: "localhost",
+  user: "root",
+  password: "your_password",
+  database: "college_db"
+});
+
+// 2. Establish the connection
+db.connect((err) => {
+  if (err) {
+    console.error("Database connection failed:", err.message);
+    return;
+  }
+  console.log("Connected to MySQL database successfully!");
+});
+
+// 3. API route that queries the MySQL database
+app.get("/api/students", (req, res) => {
+  const sql = "SELECT * FROM students";
+
+  db.query(sql, (err, results) => {
+    if (err) {
+      return res.status(500).json({ error: err.message });
+    }
+    res.json(results); // Sends database rows back as JSON
+  });
+});
+
+app.listen(3000, () => {
+  console.log("API server running on http://localhost:3000");
+});
