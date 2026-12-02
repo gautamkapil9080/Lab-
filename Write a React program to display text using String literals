@@ -1,0 +1,14 @@
+import React from "react";
+
+function StringLiteralDemo() {
+  const user = "Student";
+  const subject = "ReactJS";
+
+  return (
+    <div>
+      <h2>{`Welcome ${user}, you are learning ${subject}!`}</h2>
+    </div>
+  );
+}
+
+export default StringLiteralDemo;
